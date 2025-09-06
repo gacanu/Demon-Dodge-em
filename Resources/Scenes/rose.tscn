@@ -1,0 +1,104 @@
+[gd_scene load_steps=15 format=3 uid="uid://el5d4c2f6mu"]
+
+[ext_resource type="Script" uid="uid://fgapoq6h508c" path="res://rose.gd" id="1_ghs7n"]
+[ext_resource type="Texture2D" uid="uid://djf47nugt5bha" path="res://Resources/Sprites/rose.png" id="2_yat6d"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_43sla"]
+atlas = ExtResource("2_yat6d")
+region = Rect2(360, 0, 40, 44)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a203a"]
+atlas = ExtResource("2_yat6d")
+region = Rect2(400, 0, 40, 44)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y57pd"]
+atlas = ExtResource("2_yat6d")
+region = Rect2(0, 0, 40, 44)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1veci"]
+atlas = ExtResource("2_yat6d")
+region = Rect2(40, 0, 40, 44)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nf8ya"]
+atlas = ExtResource("2_yat6d")
+region = Rect2(80, 0, 40, 44)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o43fu"]
+atlas = ExtResource("2_yat6d")
+region = Rect2(120, 0, 40, 44)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ssj5l"]
+atlas = ExtResource("2_yat6d")
+region = Rect2(160, 0, 40, 44)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rmmes"]
+atlas = ExtResource("2_yat6d")
+region = Rect2(200, 0, 40, 44)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r5y1q"]
+atlas = ExtResource("2_yat6d")
+region = Rect2(240, 0, 40, 44)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0358s"]
+atlas = ExtResource("2_yat6d")
+region = Rect2(280, 0, 40, 44)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jugny"]
+atlas = ExtResource("2_yat6d")
+region = Rect2(320, 0, 40, 44)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3r33l"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_43sla")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a203a")
+}],
+"loop": true,
+"name": &"attack",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y57pd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1veci")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nf8ya")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o43fu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ssj5l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rmmes")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r5y1q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0358s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jugny")
+}],
+"loop": false,
+"name": &"sprout",
+"speed": 5.0
+}]
+
+[node name="Rose" type="Node2D"]
+script = ExtResource("1_ghs7n")
+metadata/_edit_vertical_guides_ = [0.0]
+metadata/_edit_horizontal_guides_ = [-10.0]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_3r33l")
+animation = &"sprout"
+autoplay = "sprout"

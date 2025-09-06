@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://d3xpt3ejk80em"]
+
+[ext_resource type="Script" uid="uid://ciibxb1kc8yoy" path="res://Resources/Scenes/orbitingbullet.gd" id="1_68s8n"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uowx4"]
+size = Vector2(5, 5)
+
+[node name="Bullet" type="CharacterBody2D"]
+script = ExtResource("1_68s8n")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+z_index = 1
+offset_right = 5.0
+offset_bottom = 5.0
+
+[node name="BulletArea" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BulletArea"]
+position = Vector2(2.5, 2.5)
+shape = SubResource("RectangleShape2D_uowx4")
+debug_color = Color(0.949923, 5.77569e-07, 0.571124, 0.42)

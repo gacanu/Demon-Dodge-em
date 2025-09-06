@@ -1,0 +1,32 @@
+[gd_scene load_steps=6 format=3 uid="uid://c06ygd2kseehr"]
+
+[ext_resource type="Script" uid="uid://blb8a6ggf3la0" path="res://Resources/Scripts/cross_reticle.gd" id="1_6c0tm"]
+[ext_resource type="Texture2D" uid="uid://dptuqcd26wgob" path="res://Resources/Sprites/crossreticle.png" id="2_6up2b"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hrxmu"]
+atlas = ExtResource("2_6up2b")
+region = Rect2(0, 0, 21, 21)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a7roa"]
+atlas = ExtResource("2_6up2b")
+region = Rect2(21, 0, 21, 21)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xp811"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hrxmu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a7roa")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="CrossReticle" type="Node2D"]
+script = ExtResource("1_6c0tm")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_xp811")

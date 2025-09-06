@@ -1,0 +1,29 @@
+[gd_scene load_steps=3 format=3 uid="uid://c5uwyjswvg2yv"]
+
+[ext_resource type="Script" uid="uid://dvk2jp4nni8xk" path="res://Resources/Scripts/bullet.gd" id="1_6pb5k"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uowx4"]
+size = Vector2(5, 5)
+
+[node name="Bullet" type="CharacterBody2D"]
+script = ExtResource("1_6pb5k")
+
+[node name="ColorRect2" type="ColorRect" parent="."]
+z_index = 1
+offset_left = -1.0
+offset_top = -1.0
+offset_right = 6.0
+offset_bottom = 6.0
+color = Color(0.0901961, 0.0666667, 0.101961, 1)
+
+[node name="ColorRect" type="ColorRect" parent="."]
+z_index = 1
+offset_right = 5.0
+offset_bottom = 5.0
+
+[node name="BulletArea" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BulletArea"]
+position = Vector2(2.5, 2.5)
+shape = SubResource("RectangleShape2D_uowx4")
+debug_color = Color(0.949923, 5.77569e-07, 0.571124, 0.42)

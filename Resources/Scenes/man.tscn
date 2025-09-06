@@ -1,0 +1,58 @@
+[gd_scene load_steps=8 format=3 uid="uid://cotbea1x4mj3l"]
+
+[ext_resource type="Script" uid="uid://w5n4yvum1s4l" path="res://man.gd" id="1_uwaep"]
+[ext_resource type="Texture2D" uid="uid://dapos0panrhu5" path="res://Resources/Sprites/man.png" id="2_55hgk"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qx0mq"]
+atlas = ExtResource("2_55hgk")
+region = Rect2(0, 0, 43, 59)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gnoov"]
+atlas = ExtResource("2_55hgk")
+region = Rect2(43, 0, 43, 59)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2g56m"]
+atlas = ExtResource("2_55hgk")
+region = Rect2(86, 0, 43, 59)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4ahwi"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qx0mq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gnoov")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2g56m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gnoov")
+}],
+"loop": true,
+"name": &"eyeopen",
+"speed": 4.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uwaep"]
+size = Vector2(34, 58)
+
+[node name="Man" type="CharacterBody2D"]
+script = ExtResource("1_uwaep")
+metadata/_edit_vertical_guides_ = [2.0]
+metadata/_edit_horizontal_guides_ = [-47.0]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -30)
+sprite_frames = SubResource("SpriteFrames_4ahwi")
+animation = &"eyeopen"
+autoplay = "eyeopen"
+frame_progress = 0.167091
+
+[node name="BulletArea" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BulletArea"]
+position = Vector2(2, -30)
+shape = SubResource("RectangleShape2D_uwaep")
+debug_color = Color(0.949923, 5.77569e-07, 0.571124, 0.42)

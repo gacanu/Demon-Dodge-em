@@ -1,0 +1,7 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://b3hdatxtolon5"]
+
+[ext_resource type="Shader" uid="uid://b2w4le7umtmti" path="res://Resources/Sprites/Shaders/transition_scene.gdshader" id="1_xcqhu"]
+
+[resource]
+shader = ExtResource("1_xcqhu")
+shader_parameter/frame = 0.0
